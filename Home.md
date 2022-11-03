@@ -17,5 +17,11 @@ To assist in meal planning, Lunch Munch will allow one to track their food stora
 
 </p>
 
-## Diagram:
+## Mockup:
 ![LunchMunch](https://user-images.githubusercontent.com/80024933/195791604-a6b21ff7-e638-4aa3-85e3-c94c69f620c8.png)
+
+[Link to Figma Mockup](https://www.figma.com/file/OPS8HUPxFzCqwsDFSTLIXL/Mockup?node-id=0%3A1)
+
+## Project UML
+
+[Link to UML Diagram](https://drive.google.com/file/d/120bk1rLtSvyzmv15B-VbGc80-bn-_BOW/view?usp=sharing)
