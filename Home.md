@@ -6,7 +6,7 @@ Lunch Munch is an android app currently being developed as a group assignment un
 
 To assist in meal planning, Lunch Munch will allow one to track their food storage, record their recipes, plan their meals for several days, and prepare shopping lists.
 
-## CRC Card
+## CRC Cards
 <p align="center">
 
 <img src="https://user-images.githubusercontent.com/80024933/195794945-7d58ada4-a8c6-452c-84ad-5470c1f9da28.jpg" width="400" height="420"/>
