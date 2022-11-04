@@ -24,4 +24,4 @@ To assist in meal planning, Lunch Munch will allow one to track their food stora
 
 ## Project UML
 
-[Link to UML Diagram](https://drive.google.com/drive/u/1/my-drive)
+[Link to UML Diagram](https://drive.google.com/file/d/1jJ_oNavz_TvNViM_qJXHU9DmjfgyejQP/view?usp=share_link)
