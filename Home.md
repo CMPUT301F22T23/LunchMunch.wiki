@@ -2,7 +2,7 @@
 
 <img width="578" alt="Lunch Munch" src="https://user-images.githubusercontent.com/80024933/195800202-b6b88fff-3cab-417e-8e43-de6c23fa3b62.png">
 
-Lunch Munch is an android app currently being developed as a group assignment under the advisory of TA Afiya Fahmida Sarah for UofA's Cmput 301. 
+Lunch Munch is an android app developed as a group assignment under the advisory of TA Afiya Fahmida Sarah for UofA's Cmput 301. 
 
 To assist in meal planning, Lunch Munch will allow one to track their food storage, record their recipes, plan their meals for several days, and prepare shopping lists.
 
